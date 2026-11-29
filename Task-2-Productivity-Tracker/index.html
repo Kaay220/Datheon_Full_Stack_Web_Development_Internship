@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>TaskFlow | Productivity Tracker</title>
+
+  <link rel="icon" href="./favicon.svg?v=3" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="brand">
+      <img src="favicon.svg" alt="TaskFlow logo">
+      <h1>TaskFlow</h1>
+    </div>
+
+    <button id="themeToggle" class="theme-toggle" type="button">
+      ☀️ Light Mode
+    </button>
+  </header>
+
+
+  <main class="dashboard">
+
+    <!-- WELCOME SECTION -->
+    <section class="welcome-section">
+      <div>
+        <p class="welcome-label">YOUR PRODUCTIVITY SPACE</p>
+        <h2>Welcome back!</h2>
+        <p>Let's make today count. One task at a time.</p>
+      </div>
+
+      <p id="currentDate" class="current-date"></p>
+    </section>
+
+
+    <!-- TASK STATISTICS -->
+    <section class="stats-grid">
+
+      <article class="stat-card">
+        <p>Total Tasks</p>
+        <h3 id="totalTasks">0</h3>
+        <span>All your tasks</span>
+      </article>
+
+      <article class="stat-card">
+        <p>Completed</p>
+        <h3 id="completedTasks">0</h3>
+        <span>Tasks finished</span>
+      </article>
+
+      <article class="stat-card">
+        <p>Active</p>
+        <h3 id="activeTasks">0</h3>
+        <span>Tasks in progress</span>
+      </article>
+
+      <article class="stat-card">
+        <p>Overdue</p>
+        <h3 id="overdueTasks">0</h3>
+        <span>Past due date</span>
+      </article>
+
+    </section>
+
+
+    <!-- DAILY PROGRESS -->
+    <section class="progress-section">
+      <div class="section-heading">
+        <div>
+          <h2>Daily Progress</h2>
+          <p>Track how much you've accomplished.</p>
+        </div>
+
+        <strong id="progressText">0%</strong>
+      </div>
+
+      <div
+        class="progress-track"
+        role="progressbar"
+        aria-label="Task completion progress"
+        aria-valuemin="0"
+        aria-valuemax="100"
+        aria-valuenow="0"
+        id="progressBar"
+      >
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </section>
+
+
+    <!-- ADD TASK SECTION -->
+    <section class="task-form">
+      <div class="section-heading">
+        <div>
+          <h2>Create a New Task</h2>
+          <p>What would you like to accomplish?</p>
+        </div>
+      </div>
+
+      <form id="taskForm">
+
+        <div class="form-group">
+          <label for="taskTitle">Task Title</label>
+
+          <input
+            type="text"
+            id="taskTitle"
+            placeholder="Enter your task..."
+            required
+          >
+        </div>
+
+        <div class="form-row">
+
+          <div class="form-group">
+            <label for="taskCategory">Category</label>
+
+            <select id="taskCategory" required>
+              <option value="">Choose category</option>
+              <option value="Work">Work</option>
+              <option value="Personal">Personal</option>
+              <option value="Study">Study</option>
+              <option value="Others">Others</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="taskDueDate">Due Date</label>
+
+            <input type="date" id="taskDueDate">
+          </div>
+
+        </div>
+
+        <button type="submit" class="add-task-btn">
+          + Add Task
+        </button>
+
+      </form>
+    </section>
+
+
+    <!-- TASK MANAGEMENT SECTION -->
+    <section class="task-list">
+
+      <div class="section-heading">
+        <div>
+          <h2>My Tasks</h2>
+          <p>Manage and organize your activities.</p>
+        </div>
+      </div>
+
+
+      <!-- SEARCH -->
+      <input
+        type="search"
+        id="searchInput"
+        placeholder="Search your tasks..."
+        aria-label="Search tasks"
+      >
+
+
+      <!-- FILTERS -->
+      <div class="filter-area">
+
+        <div class="task-filters">
+          <button class="filter-btn active" data-filter="all" type="button">
+            All
+          </button>
+
+          <button class="filter-btn" data-filter="active" type="button">
+            Active
+          </button>
+
+          <button class="filter-btn" data-filter="completed" type="button">
+            Completed
+          </button>
+        </div>
+
+      </div>
+
+      <!-- TASK CONTROLS -->
+      <div class="task-controls">
+
+        <!-- CATEGORY FILTER -->
+
+        <select id="categoryFilter">
+          <option value="all">All Categories</option>
+          <option value="Work">Work</option>
+          <option value="Personal">Personal</option>
+          <option value="Study">Study</option>
+          <option value="Others">Others</option>
+        </select>
+
+        <!-- TASK SORTING -->
+         
+        <select id="sortTasks">
+          <option value ="newest">Newest First</option>
+          <option value ="oldest">Oldest First</option>
+          <option value="due-asc">Earliest Due Date</option>
+          <option value="due-desc">Latest Due Date</option>
+       </select>
+
+      </div>
+
+      <!-- TASK DISPLAY -->
+      <div id="taskContainer">
+
+        <div class="empty-state">
+          <h3>No tasks yet</h3>
+          <p>Your tasks will appear here once you add them.</p>
+        </div>
+
+      </div>
+
+      <!-- CLEAR COMPLETED TASKS BUTTON -->
+
+      <button id="clearCompleted" class="clear-completed-btn" type="button">
+        Clear Completed Tasks
+     </button>
+
+    </section>
+
+  </main>
+
+
+  <footer class="footer">
+    <img src="gk-logo.svg" alt="Gift Kamsiyochi Logo" class="personal-logo">
+    <p>TaskFlow &copy; 2026. 
+      Built with ❤️ by <strong>Gift Kamsiyochi Egbunine</strong>.
+      Stay focused. Stay productive.
+    </p>
+  </footer>
+
+<a href="#top" class="scroll-top" aria-label="scroll to top">↑</a>
+  <script src="script.js"></script>
+
+</body>
+</html>
