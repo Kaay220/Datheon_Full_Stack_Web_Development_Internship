@@ -1,4 +1,4 @@
-# Gift Kamsiyochi Egbunine — Developer Portfolio
+# Gift Kamsiyochi Egbunine — Task-1-Developer Portfolio
 
 Welcome to my personal developer portfolio, built as part of the **Datheon Full Stack Web Development Internship**.
 
@@ -97,6 +97,10 @@ To run this project locally:
    ```
 
 5. Open the local URL displayed in your terminal.
+
+## Live Demo
+
+https://gift-dev-portfolio.netlify.app/
 
 ### Production Build
 

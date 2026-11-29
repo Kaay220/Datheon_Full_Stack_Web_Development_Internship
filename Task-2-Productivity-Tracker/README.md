@@ -37,11 +37,13 @@ The application provides a simple dashboard where users can create tasks, track 
 
 1. Clone the repository:
 
+   ```bash
    git clone https://github.com/Kaay220/Datheon_Full_Stack_Web_Development_Internship.git
    ```
 
 2. Navigate to the project folder:
 
+   ```bash
    cd Datheon_Full_Stack_Web_Development/Task-2-Productivity-Tracker
    ```
 
@@ -60,7 +62,7 @@ No additional dependencies are required.
 
 ## Live Demo
 
-
+https://taskflow-gk.netlify.app/
 
 ## Author
 
