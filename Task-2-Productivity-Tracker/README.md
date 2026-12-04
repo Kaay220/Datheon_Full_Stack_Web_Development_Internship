@@ -68,4 +68,6 @@ https://taskflow-gk.netlify.app/
 
 **Gift Kamsiyochi**
 
-Built as part of the Datheon Full Stack Web Development Internship - Task 2.
+Software Developer
+
+Built as part of the *Datheon Full Stack Web Development Internship* - Task 2.

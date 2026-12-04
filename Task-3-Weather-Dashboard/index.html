@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Dashboard</title>
+
+    <link rel="icon" type="image/svg+xml" href="/Task-3-Weather-Dashboard/favicon.svg">
+     
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <!-- HEADER -->
+
+        <header class="header">
+            <h1>
+                <i class="fa-solid fa-cloud-sun"></i>
+                Weather Dashboard
+            </h1>
+            <p>Real-time weather and climate telemetry</p>
+        </header>
+
+        <!-- CITY SEARCH -->
+
+        <section class="search-section">
+            <form id="search-form">
+                <input
+                    type="text"
+                    id="city-input"
+                    placeholder="Search for a city..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit" id="search-btn">
+                    Search
+                </button>
+            </form>
+        </section>
+
+        <!-- INTERACTIVE WORLD MAP -->
+
+       <section class="map-section">
+           <div id="map"></div>
+       </section>
+
+        <!-- LOADING AND ERROR MESSAGES -->
+
+        <div id="loading" class="loading hidden">
+            Loading weather data...
+        </div>
+
+        <div id="error-message" class="error-message hidden"></div>
+
+        <!-- CURRENT WEATHER -->
+
+        <main id="weather-container" class="weather-container hidden">
+
+            <section class="current-weather">
+
+                <div class="location">
+                    <h2 id="city-name">City Name</h2>
+                    <p id="current-date">Date</p>
+                </div>
+
+                <div class="weather-main">
+                    <div class="weather-icon">
+                        <img id="weather-icon" src="" alt="Weather icon">
+                    </div>
+
+                    <div class="temperature">
+                        <h2 id="temperature">--°C</h2>
+                        <p id="weather-description">Weather condition</p>
+                    </div>
+
+                    <!-- WEATHER STATUS INDICATOR -->
+
+                   <div class="weather-status" id="weather-status">
+                       Current Weather
+                   </div>
+                </div>
+
+            </section>
+
+            <!-- WEATHER TELEMETRY -->
+
+            <section class="weather-details">
+
+                <div class="detail-card">
+                    <h3>Humidity</h3>
+                    <p id="humidity">--%</p>
+                </div>
+
+                <div class="detail-card">
+                    <h3>Wind Speed</h3>
+                    <p id="wind-speed">-- m/s</p>
+                </div>
+
+                <div class="detail-card">
+                    <h3>Pressure</h3>
+                    <p id="pressure">-- hPa</p>
+                </div>
+
+            </section>
+
+            <!-- FIVE-DAY FORECAST -->
+
+            <section class="forecast-section">
+
+                <h2>5-Day Forecast</h2>
+
+                <div id="forecast-container" class="forecast-container">
+                    <!-- Forecast cards will be generated with JavaScript -->
+                </div>
+
+            </section>
+
+        </main>
+        <!-- FOOTER -->
+       <footer class="footer">
+          <p> &copy; 2026 Gift Egbunine | Weather Dashboard</p>
+       </footer>
+    </div>
+     
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
