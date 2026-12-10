@@ -50,8 +50,6 @@ exports.handler = async (event) => {
 
         const data = await response.json();
 
-        console.log("OpenWeatherMap response:", response.status, data.message || "Request successful");
-
         return {
             statusCode: response.status,
             headers: {
