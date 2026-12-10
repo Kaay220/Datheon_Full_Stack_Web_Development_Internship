@@ -18,9 +18,10 @@ A responsive, real-time weather dashboard that allows users to search for cities
 ## Technologies & Tools Used
 
 - HTML5
-- CSS3 (flexbox)
+- CSS3 (Flexbox)
 - JavaScript (ES6+)
 - OpenWeatherMap API
+- Netlify Functions (serverless backend)
 - Fetch API
 - Async / Await
 - Leaflet.js
@@ -32,41 +33,61 @@ A responsive, real-time weather dashboard that allows users to search for cities
 
 The application uses OpenWeatherMap to retrieve current weather conditions and five-day forecast data.
 
+API requests are handled through a Netlify serverless function to keep the API key out of the frontend source code.
+
 ## Installation and Setup
 
-1. Clone the repository:
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/Kaay220/Datheon_Full_Stack_Web_Development_Internship.git
 ```
 
-2. Navigate to the project directory:
+### 2. Navigate to the project directory
 
 ```bash
 cd Datheon_Full_Stack_Web_Development_Internship/Task-3-Weather-Dashboard
 ```
 
-3. Create an account at OpenWeatherMap and generate an API key.
+### 3. Configure the OpenWeatherMap API key
 
-4. Create a `config.js` file in the project folder and add:
+- Create an account at [OpenWeatherMap](https://openweathermap.org/api).
+- Generate an API key.
+- Create a `.env` file in the project folder.
+- Add your API key:
 
-```javascript
-const API_KEY = "YOUR_API_KEY";
+```env
+OPENWEATHER_API_KEY=your_actual_api_key
 ```
 
-5. Ensure `config.js` is included in `.gitignore` so your API key is not uploaded to GitHub.
+The `.env` file is excluded from Git to protect the API key.
 
-6. Open the project using Visual Studio Code and run it with Live Server.
+The `.env.example` file provides a template for the required environment variable.
 
+### 4. Deployment on Netlify
+
+1. Push the project to GitHub.
+2. Connect the GitHub repository to Netlify.
+3. Set the base directory to `Task-3-Weather-Dashboard`.
+4. Set the publish directory to `.`.
+5. Add the environment variable `OPENWEATHER_API_KEY` in Netlify site settings.
+6. Deploy the website.
+
+Netlify automatically builds and deploys the project whenever changes are pushed to the connected GitHub repository.
 ## Project Structure
 
 ```text
 Task-3-Weather-Dashboard/
 │
+├── netlify/
+│   └── functions/
+│       └── weather.js
+│
+├── .env.example
+├── netlify.toml
 ├── index.html
 ├── style.css
 ├── script.js
-├── config.js
 ├── favicon.svg
 └── README.md
 ```
@@ -82,8 +103,12 @@ This project demonstrates practical experience with:
 - JavaScript array methods, including map().
 - CSS Flexbox and responsive web design.
 - Interactive maps using Leaflet.js.
+- Serverless backend development using Netlify Functions.
+- Environment variable management and API key protection.
 
 ## Live Demo
+
+
 
 ## Author
 

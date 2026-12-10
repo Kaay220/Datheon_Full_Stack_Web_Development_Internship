@@ -75,7 +75,7 @@ async function getCurrentWeather(city) {
 
     try {
         const response = await fetch(
-            `https://api.openweathermap.org/data/2.5/weather?q=${encodeURIComponent(city)}&appid=${API_KEY}&units=metric`
+            `/.netlify/functions/weather?city=${encodeURIComponent(city)}&type=weather`
         );
 
         const data = await response.json();
@@ -95,7 +95,7 @@ async function getCurrentWeather(city) {
         if (error.message === "city not found") {
             showError("City not found. Please enter a valid city.");
         } else {
-            showError("Unable to retrieve weather data. Please check your connection or API key.");
+            showError("Unable to retrieve weather data. Please check your connection.");
         }
 
         return null;
@@ -205,7 +205,7 @@ async function getForecast(city) {
 
     try {
         const response = await fetch(
-            `https://api.openweathermap.org/data/2.5/forecast?q=${encodeURIComponent(city)}&appid=${API_KEY}&units=metric`
+            `/.netlify/functions/weather?city=${encodeURIComponent(city)}&type=forecast`
         );
 
         const data = await response.json();
