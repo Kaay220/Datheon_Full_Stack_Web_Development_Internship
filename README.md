@@ -160,7 +160,7 @@ Task 1: https://gift-dev-portfolio.netlify.app/
 
 Task 2: https://taskflow-gk.netlify.app/
 
-Task 3: 
+Task 3: https://task-3-weather-dashboard.netlify.app/
 
 Task 4:
 
@@ -180,4 +180,4 @@ Email: giftkamsi2@gmail.com
 
 ---
 
-*Built with dedication, curosity, consistency, and a commitment to continuous learning.*
+*Built with dedication, curiosity, consistency, and a commitment to continuous learning.*

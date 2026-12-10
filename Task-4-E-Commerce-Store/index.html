@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KaayVerse | Style Beyond Limits</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="/Task-4-E-Commerce-Store/favicon.svg" >
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- KAAYVERSE STORE CONTENT -->
+
+   <!-- NAVIGATION BAR -->
+
+   <header class="navbar">
+
+    <!-- MOBILE MENU BUTTON -->
+       <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+           <i class="fa-solid fa-bars"></i>
+       </button>
+
+        <!-- BRAND LOGO -->
+        <a href="#" class="logo">
+            KAAY<span>VERSE</span>
+           <small>.</small>
+       </a>
+
+        <!-- NAVIGATION LINKS -->
+        <nav class="nav-links">
+          <a href="#" class="active">Home</a>
+          <a href="#shop">Shop</a>
+          <a href="#categories">Categories</a>
+       </nav>
+
+       <!-- NAVIGATION ACTIONS -->
+        <div class="nav-actions">
+
+            <!-- SEARCH BUTTON -->
+            <button class="nav-icon" id="search-toggle" aria-label="Search products">
+               <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+
+          <!-- CART BUTTON -->
+          <button class="cart-button" aria-label="Shopping cart">
+             <i class="fa-solid fa-bag-shopping"></i>
+              <span class="cart-count">0</span>
+           </button>
+        </div>
+    </header>
+
+    <!-- SHOPPING CART PANEL -->
+
+    <div class="cart-overlay" id="cart-overlay">
+
+       <div class="cart-panel">
+
+           <div class="cart-header">
+              <h2>Your Shopping Cart (<span id="cart-item-count">0</span> items)</h2>
+
+             <button class="close-cart" id="close-cart" aria-label="Close cart">
+                 <i class="fa-solid fa-xmark"></i>
+              </button>
+          </div>
+
+          <div class="cart-items" id="cart-items">
+             <!-- Cart products will appear here -->
+          </div>
+
+          <div class="cart-footer">
+
+              <button class="continue-shopping" id="continue-shopping">
+                  <i class="fa-solid fa-arrow-left"></i>
+                  CONTINUE SHOPPING
+                </button>
+
+               <div class="cart-total">
+                  <span>Total:</span>
+                  <strong id="cart-total">$0.00</strong>
+              </div>
+
+              <button class="checkout-btn">
+                   PROCEED TO CHECKOUT
+                  <i class="fa-solid fa-arrow-right"></i>
+              </button>
+          </div>
+       </div>
+  </div>
+
+
+  <!-- CHECKOUT MODAL -->
+
+  <div class="checkout-overlay" id="checkout-overlay">
+      <div class="checkout-modal">
+
+           <div class="checkout-header">
+              <h2>Complete Your Order</h2>
+
+              <button class="close-checkout" id="close-checkout" aria-label="Close checkout">
+                  <i class="fa-solid fa-xmark"></i>
+              </button>
+           </div>
+
+           <p class="checkout-subtitle">
+              You're just one step away from your new favourites.
+           </p>
+
+         <!-- ORDER SUMMARY -->
+         <div class="order-summary">
+
+              <h3>Order Summary</h3>
+
+              <div class="summary-row">
+                  <span>Subtotal</span>
+                  <strong id="checkout-subtotal">$0.00</strong>
+               </div>
+
+               <div class="summary-row">
+                   <span>Shipping</span>
+                   <strong id="checkout-shipping">$0.00</strong>
+               </div>
+
+               <div class="summary-row">
+                  <span>Tax</span>
+                  <strong id="checkout-tax">$0.00</strong>
+               </div>
+
+              <div class="summary-row summary-grand-total">
+                    <span>Total</span>
+                    <strong id="checkout-total">$0.00</strong>
+               </div>
+           </div>
+
+
+           <form id="checkout-form">
+
+               <div class="form-group">
+                   <label for="customer-name">Full Name</label>
+                   <input
+                      type="text"
+                      id="customer-name"
+                      placeholder="Enter your full name"
+                      required
+                    >
+               </div>
+
+              <div class="form-group">
+                   <label for="customer-email">Email Address</label>
+                   <input
+                      type="email"
+                      id="customer-email"
+                      placeholder="Enter your email address"
+                      required
+                   >
+               </div>
+
+               <div class="form-group">
+                   <label for="customer-address">Delivery Address</label>
+                   <textarea
+                      id="customer-address"
+                      placeholder="Enter your delivery address"
+                      required
+                    ></textarea>
+               </div>
+
+               <div class="form-group">
+                   <label for="customer-phone">Phone Number</label>
+                   <input
+                      type="tel"
+                       id="customer-phone"
+                      placeholder="Enter your phone number"
+                      required
+                    >
+               </div>
+
+               <button type="submit" class="place-order-btn">
+                  PLACE ORDER
+                  <i class="fa-solid fa-arrow-right"></i>
+              </button>
+           </form>
+       </div>
+    </div>
+
+   <!-- ORDER SUCCESS MODAL -->
+    
+   <div class="success-overlay" id="success-overlay">
+       <div class="success-modal">
+
+           <div class="success-icon">
+               <i class="fa-solid fa-check"></i>
+          </div>
+
+          <h2>Order Placed Successfully!</h2>
+
+          <p>
+              Thank you for shopping with KaayVerse.
+              Your order has been received.
+           </p>
+
+          <button class="success-close-btn" id="success-close-btn">
+               CONTINUE SHOPPING
+          </button>
+       </div>
+   </div>
+
+
+   <!-- ADD TO CART CONFIRMATION MODAL -->
+   <div class="add-confirmation-overlay" id="add-confirmation-overlay">
+       <div class="add-confirmation-modal">
+
+            <div class="confirmation-icon">
+               <i class="fa-solid fa-cart-plus"></i>
+           </div>
+
+           <h2>Add to Cart?</h2>
+
+           <p>
+               Would you like to add
+               <strong id="confirm-product-name">this product</strong>
+               to your shopping cart?
+           </p>
+
+            <div class="confirmation-buttons">
+               <button id="confirm-add-to-cart" class="confirm-add-btn">
+                  YES, ADD IT
+               </button>
+
+              <button id="cancel-add-to-cart" class="cancel-add-btn">
+                  CANCEL
+              </button>
+          </div>
+       </div>
+   </div>
+
+
+   <!-- PRODUCT ADDED SUCCESS MODAL -->
+   <div class="cart-added-overlay" id="cart-added-overlay">
+        <div class="cart-added-modal">
+
+           <div class="cart-added-icon">
+              <i class="fa-solid fa-check"></i>
+           </div>
+
+           <h2>Added to Cart Successfully!</h2>
+
+           <p>
+              Your product has been added to your shopping cart.
+           </p>
+
+           <div class="cart-added-buttons">
+              <button id="go-to-cart" class="go-to-cart-btn">
+                   GO TO CART
+                  <i class="fa-solid fa-arrow-right"></i>
+               </button>
+
+              <button id="close-cart-added" class="close-cart-added-btn">
+                   CANCEL
+              </button>
+           </div>
+      </div>
+  </div>
+
+
+    <!-- HERO SECTION -->
+
+   <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="hero-tag">
+              <i class="fa-solid fa-bolt"></i>
+              NEW SEASON. NEW ENERGY.
+          </span>
+
+          <h1>
+             MORE THAN<br>
+             STYLE. <span>A WHOLE VIBE.</span>
+          </h1>
+
+          <p>
+             Discover pieces that speak your style.
+             From everyday essentials to bold statement
+             looks, find everything you need to stand out.
+          </p>
+
+          <div class="hero-buttons">
+              <a href="#shop" class="shop-now-btn">
+                  SHOP NOW
+                  <i class="fa-solid fa-arrow-right"></i>
+               </a>
+
+               <a href="#categories" class="explore-btn">
+                  Explore Categories
+               </a>
+           </div>
+
+           <div class="hero-highlights">
+               <div class="highlight">
+                  <i class="fa-solid fa-truck-fast"></i>
+                  <span>Fast Delivery</span>
+              </div>
+
+              <div class="highlight">
+                  <i class="fa-solid fa-shield-halved"></i>
+                  <span>Secure Shopping</span>
+              </div>
+
+              <div class="highlight">
+                  <i class="fa-solid fa-star"></i>
+                  <span>Quality Picks</span>
+              </div>
+           </div>
+       </div>
+   </section>
+
+   <!-- CATEGORIES SECTION -->
+
+   <section class="categories-section" id="categories">
+
+       <div class="section-heading">
+           <div>
+              <span class="section-tag">FIND YOUR STYLE</span>
+              <h2>Explore <span>Categories.</span></h2>
+              <p>Whatever your vibe, there's something waiting for you.</p>
+           </div>
+
+           <a href="#shop" class="view-all-link">
+              View All Products
+              <i class="fa-solid fa-arrow-right"></i>
+           </a>
+      </div>
+
+      <div class="category-grid">
+
+           <button class="category-card" data-category="men's clothing">
+              <div class="category-icon">
+                  <i class="fa-solid fa-shirt"></i>
+              </div>
+              <h3>Men's Fashion</h3>
+             <span>Explore Collection</span>
+           </button>
+
+           <button class="category-card" data-category="women's clothing">
+              <div class="category-icon">
+                  <i class="fa-solid fa-person-dress"></i>
+              </div>
+              <h3>Women's Fashion</h3>
+              <span>Explore Collection</span>
+          </button>
+
+          <button class="category-card" data-category="jewelery">
+              <div class="category-icon">
+                 <i class="fa-solid fa-gem"></i>
+               </div>
+              <h3>Jewelry</h3>
+              <span>Explore Collection</span>
+          </button>
+
+          <button class="category-card" data-category="electronics">
+              <div class="category-icon">
+                 <i class="fa-solid fa-headphones"></i>
+               </div>
+               <h3>Electronics</h3>
+               <span>Explore Collection</span>
+          </button>
+       </div>
+    </section>
+
+    <!-- SHOP SECTION -->
+
+    <section class="shop-section" id="shop">
+
+        <div class="search-container">
+           <input
+              type="text"
+              id="product-search"
+              placeholder="Search for products..."
+            >
+           <i class="fa-solid fa-magnifying-glass"></i>
+       </div>
+
+       <div class="section-heading">
+           <div>
+              <span class="section-tag">THE KAAYVERSE COLLECTION</span>
+              <h2>Find Your <span>Next Favourite.</span></h2>
+              <p>Discover something new. Express something different.</p>
+           </div>
+       </div>
+
+       <!-- SHOP TOOLBAR -->
+
+       <div class="shop-toolbar">
+
+           <div class="shop-filters">
+               <button class="filter-btn active" data-category="all">
+                  All Products
+               </button>
+
+               <button class="filter-btn" data-category="men's clothing">
+                  Men
+              </button>
+
+              <button class="filter-btn" data-category="women's clothing">
+                   Women
+              </button>
+
+              <button class="filter-btn" data-category="jewelery">
+                  Jewelry
+              </button>
+
+               <button class="filter-btn" data-category="electronics">
+                   Electronics
+              </button>
+           </div>
+
+           <div class="shop-sort">
+               <label for="sort-products">Sort by:</label>
+
+               <select id="sort-products">
+                  <option value="default">Featured</option>
+                  <option value="low-high">Price: Low to High</option>
+                  <option value="high-low">Price: High to Low</option>
+                  <option value="rating">Top Rated</option>
+               </select>
+            </div>
+       </div>
+
+       <!-- PRODUCT GRID -->
+
+        <div class="product-grid" id="product-grid">
+
+           <!-- Products will be displayed here using JavaScript -->
+       </div>
+  </section>
+
+    <!-- BACK TO TOP BUTTON -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+   </button>
+   
+  <script src="script.js"></script>
+
+
+</body>
+</html>
