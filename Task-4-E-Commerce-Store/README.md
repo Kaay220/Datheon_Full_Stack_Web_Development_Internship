@@ -107,6 +107,10 @@ This project demonstrates practical application of:
 - Responsive Web Design
 - Form Validation
 
+## Live Demo
+
+[View KaayVerse Live](https://kaayverse-store.netlify.app/)
+
 ## Author
 
 **Gift Kamsiyochi Egbunine**

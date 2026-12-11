@@ -160,9 +160,9 @@ Task 1: https://gift-dev-portfolio.netlify.app/
 
 Task 2: https://taskflow-gk.netlify.app/
 
-Task 3: https://task-3-weather-dashboard.netlify.app/
+Task 3: https://weather-dashboard-gk.netlify.app/
 
-Task 4:
+Task 4: https://kaayverse-store.netlify.app/
 
 ## Author
 

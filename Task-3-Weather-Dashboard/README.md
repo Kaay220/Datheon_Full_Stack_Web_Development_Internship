@@ -108,7 +108,7 @@ This project demonstrates practical experience with:
 
 ## Live Demo
 
-https://task-3-weather-dashboard.netlify.app/
+https://weather-dashboard-gk.netlify.app/
 
 ## Author
 
